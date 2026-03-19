@@ -1,0 +1,2 @@
+"use client";import { ArrowLeft } from "lucide-react";import Link from "next/link";
+export default function Page(){return(<div className="min-h-screen bg-[#0A0A0A] flex items-center justify-center px-4"><div className="text-center"><h1 className="text-2xl font-black mb-4" style={{color:"#8B5CF6"}}>vibe — Coming with Pro</h1><Link href="/" className="text-sm text-gray-500">← Back</Link></div></div>);}
